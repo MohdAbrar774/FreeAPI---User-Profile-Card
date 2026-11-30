@@ -8,6 +8,8 @@ and displays each user in a clean profile card layout.
 - Fetches random users from the FreeAPI public API
 - Displays user profile image, name, email, age, gender, location, phone, and nationality
 - Includes loading and error states
+- Supports searching profiles by name, email, gender, or location
+- Can refresh the profile list or retry after a failed request
 - Uses a responsive card grid
 - Styled with a dark and light warm neutral theme
 

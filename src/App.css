@@ -38,6 +38,66 @@
   line-height: 1.7;
 }
 
+.directory-controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.search-field {
+  flex: 1;
+}
+
+.search-field input {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid rgba(95, 118, 88, 0.32);
+  border-radius: 8px;
+  color: #231f19;
+  background: #fffaf1;
+}
+
+.search-field input:focus-visible,
+.refresh-button:focus-visible,
+.retry-button:focus-visible {
+  outline: 3px solid #d99a61;
+  outline-offset: 2px;
+}
+
+.refresh-button,
+.retry-button {
+  min-height: 46px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 8px;
+  color: #fffaf1;
+  background: #566c4c;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.refresh-button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.results-count {
+  margin: 0 0 16px;
+  color: #efe2cd;
+  font-size: 0.9rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
 .status-message {
   width: fit-content;
   margin: 48px auto;
@@ -52,6 +112,15 @@
 .error-message {
   border-color: rgba(145, 55, 38, 0.34);
   color: #7c2d20;
+}
+
+.error-message p {
+  margin: 0 0 12px;
+}
+
+.retry-button {
+  color: #fffaf1;
+  background: #7c2d20;
 }
 
 .cards-grid {
@@ -162,6 +231,14 @@
 
   .section-heading h1 {
     font-size: 2.45rem;
+  }
+
+  .directory-controls {
+    flex-direction: column;
+  }
+
+  .refresh-button {
+    width: 100%;
   }
 
   .card-body {
